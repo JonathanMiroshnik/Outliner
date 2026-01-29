@@ -1,0 +1,22 @@
+# Requirements for background removal and outline creation scripts
+# These dependencies are needed for remove_bg.py and create_outline.py
+
+# Background removal with rembg
+rembg>=2.0.50
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Installation notes:
+# 1. Install with: pip install -r requirements_bg_outline.txt
+# 2. For rembg, you might need additional dependencies for optimal performance:
+#    - For CPU: rembg should work out of the box
+#    - For GPU: Additional CUDA dependencies may be needed
+# 3. OpenCV (opencv-python) includes numpy as a dependency
+
+# Optional dependencies for additional functionality:
+# matplotlib>=3.7.0  # For visualization/debugging (not required for core functionality)
+
+# Version constraints ensure compatibility with the scripts
